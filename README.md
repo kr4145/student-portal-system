@@ -1,1 +1,2 @@
-# student-portal-system
+# Student-Portal-System
+Student Portal System
